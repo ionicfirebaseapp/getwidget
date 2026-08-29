@@ -46,12 +46,12 @@
 ## Quick start
 
 Read the [Getting started page](https://docs.getwidget.dev)
-Forum [Support and discussion ](https://forum.getwidget.dev)
+Forum [Support and discussion](https://github.com/ionicfirebaseapp/getwidget/discussions)
 
 ## Features
 we have launched the library with the following components :
 
-[GETWIDGET WIDGET COLLECTION](https://www.getwidget.dev/features)
+[GETWIDGET WIDGET COLLECTION](https://docs.getwidget.dev)
 
  #### [Flutter Button Widget](https://docs.getwidget.dev/gf-button) |  [Flutter Elevated Button Widget](https://docs.getwidget.dev/gf-button/standard-button) | [Flutter Rounded Button Widget](https://docs.getwidget.dev/gf-button/pills-button) | [Flutter Square Button Widget](https://docs.getwidget.dev/gf-button/square-button) | [Flutter Icon Button Widget](https://docs.getwidget.dev/gf-button/icon-button) | [Flutter Social Button Widget](https://docs.getwidget.dev/gf-button/social-button) | [Flutter Badge Widget](https://docs.getwidget.dev/gf-badge) |  [Flutter Avatar Widget](https://docs.getwidget.dev/gf-avatar) |  [Flutter Image Widget](https://docs.getwidget.dev/gf-image) |  [Flutter Card Widget](https://docs.getwidget.dev/gf-card) |  [Flutter Carousel Widget](https://docs.getwidget.dev/gf-carousel) | [Flutter Tile Widget](https://docs.getwidget.dev/gf-tile) | [Flutter Tabbar Widget](https://docs.getwidget.dev/gf-tab) | [Flutter Typography](https://docs.getwidget.dev/gf-typography) | [Flutter Toaster Widget](https://docs.getwidget.dev/gf-toast) | [Flutter Switch Toggle Widget](https://docs.getwidget.dev/gf-toggle) | [Flutter Drawer Widget](https://docs.getwidget.dev/gf-drawer) | [Flutter Accordion Widget](https://docs.getwidget.dev/gf-accordion) | [Flutter Alert Widget](https://docs.getwidget.dev/gf-alert) | [Flutter Appbar Widget](https://docs.getwidget.dev/gf-appbar) | [Flutter Searchbar Widget](https://docs.getwidget.dev/gf-searchbar) | [Flutter Floating Widget](https://docs.getwidget.dev/gf-floating-widget) | [Flutter Rating Widget](https://docs.getwidget.dev/gf-rating) | [Flutter Dropdown Widget](https://docs.getwidget.dev/gf-dropdown) | [Flutter Loader Widget](https://docs.getwidget.dev/gf-loader) | [Flutter Progress Bar Widget](https://docs.getwidget.dev/gf-progress-bar) | [Flutter Shimmer Widget](https://docs.getwidget.dev/gf-shimmer) |  [Flutter Animation Widget](https://docs.getwidget.dev/gf-animation) |  [Flutter Border Widget](https://docs.getwidget.dev/gf-border) |  [Flutter Bottomsheet Widget](https://docs.getwidget.dev/gf-bottomsheet) |  [Flutter Checkbox Widget](https://docs.getwidget.dev/gf-checkbox) |  [Flutter CheckboxListTile Widget](https://docs.getwidget.dev/gf-checkbox-listtile) |  [Flutter Radio Button Widget](https://docs.getwidget.dev/gf-radio) |  [Flutter Radio ListTile Widget](https://docs.getwidget.dev/gf-radio-listtile) | [Flutter Sticky Header Widget](https://docs.getwidget.dev/gf-radio-listtile)
 
@@ -150,7 +150,7 @@ GetWidget is maintained by the engineering team at [getwidget.dev](https://www.g
 ### Where do I get help?
 - Documentation: [docs.getwidget.dev](https://docs.getwidget.dev)
 - Issues and feature requests: [GitHub issues](https://github.com/ionicfirebaseapp/getwidget/issues)
-- Community forum: [forum.getwidget.dev](https://forum.getwidget.dev)
+- Community forum: [GitHub Discussions](https://github.com/ionicfirebaseapp/getwidget/discussions)
 - Commercial support / custom Flutter engineering: [getwidget.dev](https://www.getwidget.dev/)
 
  ## Copyright-and-license
